@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Quiz Maker</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <header>
+    <h1>Online Quiz Maker</h1>
+  </header>
+
+  <div class="container" id="home">
+    <h2>Welcome</h2>
+    <button onclick="showCreateQuiz()">Create Quiz</button>
+    <button onclick="startQuiz()">Take Quiz</button>
+  </div>
+
+  <div class="container hidden" id="createQuiz">
+    <h2>Create Quiz</h2>
+    <input type="text" id="question" placeholder="Enter question" />
+    <input type="text" id="opt1" placeholder="Option 1" />
+    <input type="text" id="opt2" placeholder="Option 2" />
+    <input type="text" id="opt3" placeholder="Option 3" />
+    <input type="text" id="opt4" placeholder="Option 4" />
+    <input type="number" id="correct" placeholder="Correct option (1-4)" />
+    <button onclick="addQuestion()">Add Question</button>
+    <button onclick="goHome()">Done</button>
+  </div>
+
+  <div class="container hidden" id="quiz">
+    <h2 id="qText"></h2>
+    <div id="options"></div>
+    <button onclick="nextQuestion()">Next</button>
+  </div>
+
+  <div class="container hidden" id="result">
+    <h2>Your Score</h2>
+    <p id="score"></p>
+    <button onclick="goHome()">Home</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
